@@ -1,0 +1,282 @@
+:root {
+  /* Paleta de 5 colores */
+  --color-primario: #4b101e; /* Vino profundo*/
+  --color-fondo: #fff8ee; /* Crema cálido */
+  --color-textoAcento: #c9a96e; /* Dorado suave */
+  --color-acento2: #fff7e7; /* Dorado claro */
+  --color-secundario: #8b5e3c; /* Madera/caoba */
+  --color-altOscuro: #2c2218; /* Café oscuro */
+  --color-verdeaceituna: #445528;
+  --color-oroAntiguo: #b8860b; /* Oro antiguo */
+
+  /* Tipografía */
+  --fuente-alt: "Libre Baskerville", serif;
+  --fuente-cuerpo: "Alice", sans-serif;
+  --fuente-ui: "Montserrat", sans-serif;
+  --fuente-saludo: "Work Sans", sans-serif;
+  --fuente-destacada: "Sacramento", cursive;
+
+  /* Tamaños de tipografía */
+  --tamaño-especial: 4.5rem;
+  --tamaño-h1: 2.5rem;
+  --tamaño-h2: 2rem;
+  --tamaño-h3: 1.5rem;
+  --tamaño-p: 1.25rem;
+  --tamaño-esp-capt: 1rem;
+
+  /* Interlineado */
+  --interlineadoMax: 1.75;
+  --interlineadoMin: 1.3;
+
+  --espaciado-parrafo: 1.2rem;
+}
+
+/* modifica el color de la navbar */
+.bgColor {
+  background-color: var(--color-primario) !important;
+}
+
+/* modifica el color del menu hamburguesa */
+.navbar-toggler {
+  color: var(--color-fondo);
+  border-color: var(--color-secundario);
+  border-radius: 12px;
+  border-width: 2px;
+}
+
+/* modifica el color del .svg, interior menu hamburguesa (lineas horizontales) */
+.navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28201, 169, 110,51%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='1.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* modifica el color del icono de la página, izquierda navbar */
+.bi-easel2 {
+  color: var(--color-textoAcento);
+  transition:
+    color 0.4s ease,
+    background-color 0.4s ease;
+}
+
+.bi-easel2:hover {
+  color: var(--color-fondo);
+}
+
+/* establece el color para los textos del menu */
+.nav-link {
+  color: var(--color-textoAcento);
+}
+
+.nav-link:hover {
+  color: var(--color-fondo);
+}
+
+/* marca como "activa" la página actual */
+.paginaActiva {
+  color: var(--color-fondo);
+  border-bottom: 3px solid var(--color-fondo);
+  padding-bottom: 5px;
+  display: inline-block;
+}
+
+main {
+  background-color: var(--color-acento2) !important;
+  color: var(--color-altOscuro);
+}
+
+/* Estilo parrafo introduccion */
+.introduccion {
+  text-align: justify;
+  margin: 0;
+  font-family: var(--fuente-cuerpo);
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  line-height: var(--interlineadoMax);
+}
+
+.presentacion {
+  padding-top: 4rem;
+  padding-bottom: 2rem;
+}
+
+body {
+  background-color: var(--color-primario);
+}
+
+/* agrega margen entre el contenido principal y el main */
+.containerCentral {
+  padding: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  border: 2px solid var(--color-primario);
+  border-radius: 15px;
+  background-color: var(--color-fondo) !important;
+}
+
+@media (max-width: 768px) {
+  .containerCentral {
+    padding: 1rem;
+    margin-left: 15px; /* Crea el espacio entre el borde y la pantalla */
+    margin-right: 15px;
+    width: auto; /* Permite que el contenedor se encoja para respetar los márgenes */
+  }
+}
+
+.nombreGaleriaNav {
+  margin: 15px;
+  color: var(--color-textoAcento);
+  text-align: right;
+  font-family: var(--fuente-ui);
+  transition:
+    color 0.4s ease,
+    background-color 0.4s ease;
+}
+
+.nombreGaleriaNav:hover {
+  color: var(--color-fondo);
+}
+
+p.saludo {
+  font-family: var(--fuente-saludo);
+  text-align: center;
+  color: var(--color-primario);
+  font-size: clamp(1.5rem, 5vw, var(--tamaño-h1));
+  line-height: var(--interlineadoMax);
+}
+
+.p-ayuda {
+  padding-bottom: 10px;
+  font-family: var(--fuente-saludo);
+  text-align: center;
+  color: var(--color-primario);
+  font-size: clamp(1rem, 4vw, var(--tamaño-p));
+  line-height: var(--interlineadoMax);
+}
+
+h2 {
+  font-family: var(--fuente-ui);
+  font-size: var(--tamaño-h1);
+  color: var(--color-primario);
+}
+
+h3 {
+  font-family: var(--fuente-ui);
+  font-size: var(--tamaño-h3);
+  color: var(--color-primario);
+  margin-bottom: 1.5rem;
+}
+
+label {
+  font-family: var(--fuente-ui);
+  font-size: var(--tamaño-p);
+  color: var(--color-primario);
+}
+
+option {
+  font-family: var(--fuente-ui) !important;
+  color: var(--color-primario) !important;
+}
+
+::placeholder {
+  color: var(--color-verdeaceituna) !important;
+  font-family: var(--fuente-saludo) !important;
+}
+
+p.contacto {
+  font-family: var(--fuente-alt);
+  font-size: 0.9rem;
+  font-style: normal;
+  color: var(--color-altOscuro);
+}
+
+.btn-form {
+  background-color: var(--color-primario);
+  color: var(--color-fondo);
+  border: 2px solid var(--color-oroAntiguo);
+  cursor: pointer;
+  width: 100%;
+  max-width: 180px; /* Define un ancho máximo igual para todos */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.btn-form:hover {
+  background-color: var(--color-fondo);
+  color: var(--color-primario);
+  border-color: var(--color-oroAntiguo);
+}
+
+h1.nombreDestacado {
+  padding-bottom: 10px;
+  font-family: var(--fuente-destacada);
+  color: var(--color-oroAntiguo);
+  font-size: clamp(2.5rem, 12vw, var(--tamaño-especial));
+  transition:
+    color 0.4s ease,
+    background-color 0.4s ease;
+}
+
+.nombreDestacado:hover {
+  color: var(--color-primario);
+}
+
+figcaption.figMercedes {
+  padding-top: 0.7rem;
+  font-family: var(--fuente-saludo);
+  font-size: var(--tamaño-esp-capt);
+  font-style: italic;
+  color: var(--color-verdeaceituna);
+}
+
+.botonGal {
+  margin-top: 4rem; /* Ajusta este valor para dar más espacio sin usar <br> */
+  margin-bottom: 3rem;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.btn-custom {
+  background-color: var(--color-fondo);
+  color: var(--color-primario);
+  border: 2px solid var(--color-oroAntiguo);
+  cursor: pointer;
+  width: 100%;
+  max-width: 280px; /* Define un ancho máximo igual para todos */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+.btn-custom:hover {
+  background-color: var(--color-primario);
+  color: var(--color-fondo);
+  border-color: var(--color-oroAntiguo);
+}
+
+footer {
+  /*background-color: var(--color-primario);*/
+  color: var(--color-fondo);
+  text-align: center;
+}
+
+/* Efectos y transiciones para las imagenes del sitio*/
+.img-transform {
+  transition:
+    transform 0.4s ease-in-out,
+    box-shadow 0.4s ease-in-out,
+    filter 0.4s ease;
+  cursor: pointer; /*cambia el cursor a manito para indicar interactividad*/
+  position: relative; /* Asegura que el z-index funcione correctamente */
+}
+
+.img-transform:hover {
+  /* Aumenta el tamaño de la imagen al pasar el mouse (5%) */
+  transform: scale(1.05);
+  box-shadow: 0 0 30px var(--color-oroAntiguo) !important; /* Sombra con tono oro antiguo */
+  z-index: 1; /* Asegura que la imagen se superponga a otros elementos */
+}
